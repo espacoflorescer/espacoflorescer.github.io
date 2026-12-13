@@ -69,6 +69,7 @@ nav a:hover{color:var(--y)}
 .ft::after{content:"";position:absolute;right:-40px;bottom:-40px;width:160px;height:160px;border-radius:50%;background:var(--y);opacity:.9}
 .ft img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;position:relative;z-index:1;border-radius:28px}
 .ft::after{z-index:0}
+.ft .foto{width:100%;height:100%;background:url(marilene.jpg) 50% 20%/cover no-repeat;position:relative;z-index:1;border-radius:28px;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .ft{overflow:visible}
 .ft::after{right:-22px;bottom:-22px;width:120px;height:120px}
 .sobre .nome{font:600 20px/1.3 var(--hd);color:var(--blt);margin:-.2em 0 .2em}
@@ -183,7 +184,7 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <section class="band sobre" id="sobre">
   <div class="in">
-    <div class="ft"><img src="marilene.jpg" alt="Foto de Marilene Vilas sorrindo" width="800" height="924"></div>
+    <div class="ft"><div class="foto" role="img" aria-label="Foto de Marilene Vilas sorrindo"></div></div>
     <div>
       <span class="tag">Sobre mim</span>
       <h2>Olá, eu sou a Marilene Vilas</h2>
